@@ -1,5 +1,7 @@
 # site-health-check
 
+[![CI](https://github.com/roled-uk/site-health-check/actions/workflows/ci.yml/badge.svg)](https://github.com/roled-uk/site-health-check/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A small, read-only website health checker for developers and agencies. Node.js
 20 or newer; no runtime dependencies, build step or JavaScript rendering.
 
@@ -62,3 +64,11 @@ without rendering JavaScript. WWW checks skip localhost/IP targets or unresolved
 variants. HTTP inputs skip TLS. Redirect timing includes all hops and body transfer;
 it is a single sample, not a performance benchmark. Sitemap detection is a simple
 root-element check, not XML validation. Headers are advice, not a security audit.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, tests and pull request guidance.
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for supported versions and private vulnerability reporting.
