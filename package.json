@@ -1,0 +1,11 @@
+{
+  "name": "site-health-check",
+  "version": "1.0.0",
+  "description": "Dependency-free website health checks for developers and agencies.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "site-health-check": "bin/site-health-check.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "files": ["bin/", "src/", "README.md", "LICENSE"]
+}
